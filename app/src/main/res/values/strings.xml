@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Movie Browser</string>
+
+    <string name="tab_movies">Movies</string>
+    <string name="tab_favorites">Favorites</string>
+
+    <string name="title_movies">Movies</string>
+    <string name="title_favorites">Favorites</string>
+    <string name="title_details">Details</string>
+
+    <string name="action_back">Back</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_add_favorite">Add to favorites</string>
+    <string name="action_remove_favorite">Remove from favorites</string>
+
+    <string name="error_title">Something went wrong</string>
+    <string name="error_generic">Couldn\'t load. Please try again.</string>
+
+    <string name="empty_movies_title">No movies available</string>
+    <string name="empty_movies_description">Pull again later or check the bundled data source.</string>
+
+    <string name="empty_favorites_title">No favorites yet</string>
+    <string name="empty_favorites_description">Tap the heart on any movie to add it here.</string>
+</resources>

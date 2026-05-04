@@ -1,0 +1,18 @@
+{
+  "id": 155,
+  "title": "The Dark Knight",
+  "overview": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker.",
+  "poster_path": "/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+  "backdrop_path": "/hkBaDkMWbLaf8B1lsWsKX7Ew3Xq.jpg",
+  "release_date": "2008-07-18",
+  "tagline": "Why so serious?",
+  "runtime": 152,
+  "genres": [
+    { "id": 18, "name": "Drama" },
+    { "id": 28, "name": "Action" },
+    { "id": 80, "name": "Crime" },
+    { "id": 53, "name": "Thriller" }
+  ],
+  "vote_average": 8.5,
+  "vote_count": 33000
+}

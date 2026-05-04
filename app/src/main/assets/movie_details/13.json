@@ -1,0 +1,17 @@
+{
+  "id": 13,
+  "title": "Forrest Gump",
+  "overview": "A man with a low IQ has accomplished great things in his life and been present during significant historic events—in each case, far exceeding what anyone imagined he could do. But despite all he has achieved, his one true love eludes him.",
+  "poster_path": "/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg",
+  "backdrop_path": "/yE5d3BUhE8hCnkMUJOo1QDoOGNz.jpg",
+  "release_date": "1994-07-06",
+  "tagline": "The world will never be the same once you've seen it through the eyes of Forrest Gump.",
+  "runtime": 142,
+  "genres": [
+    { "id": 35, "name": "Comedy" },
+    { "id": 18, "name": "Drama" },
+    { "id": 10749, "name": "Romance" }
+  ],
+  "vote_average": 8.5,
+  "vote_count": 26000
+}
